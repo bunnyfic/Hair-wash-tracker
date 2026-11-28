@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hair Wash Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="page on" id="title">
+ <div class="patch" style="left:45%;top:15%;width:50%;height:47%"></div>
+ <div class="patch" style="left:38.5%;top:60.5%;width:36%;height:31%"></div>
+ <div class="tt"><span class="a">Hair Wash</span><span class="b">of the</span><span class="c">Tracker</span></div>
+ <div class="menu" id="menu">
+  <button data-a="cal" class="sel">Open Calendar</button>
+  <button data-a="today">Wash Today</button>
+  <button data-a="exit">Exit</button>
+ </div>
+</div>
+<div class="page" id="calpage"><div class="cal">
+ <h1>Hair Wash Tracker</h1>
+ <div class="nav"><button id="prev">◀</button><b id="mon"></b><button id="next">▶</button></div>
+ <div class="dow"></div><div class="grid" id="grid"></div>
+ <div class="stat" id="stat"></div>
+ <div class="btns"><button id="tod">Wash Today</button><button id="back">Title</button></div>
+</div></div>
+<div id="bye">Until we meet again…<br>(refresh to return)</div>
+<script src="script.js"></script>
+</body></html>
