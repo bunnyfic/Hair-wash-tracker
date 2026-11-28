@@ -2,7 +2,7 @@
 
 ❦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ❦
 
-<img src="assets/title.jpg" alt="Hair Wash Tracker title screen" width="560">
+
 
 # 𝓗𝓪𝓲𝓻 𝓦𝓪𝓼𝓱 𝓸𝓯 𝓽𝓱𝓮 𝓣𝓻𝓪𝓬𝓴𝓮𝓻
 
