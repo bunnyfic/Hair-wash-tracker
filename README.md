@@ -10,7 +10,7 @@
 
 ❦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ❦
 
-[**🕯️ Enter the Mirror — Live Site**](https://bunnyfic.github.io/Hair-wash-tracker/)
+[**🕯️ Enter the Mirror — Live Site**](https://hair-wash-tracker-chi.vercel.app/)
 
 </div>
 
